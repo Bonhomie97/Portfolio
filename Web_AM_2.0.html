@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="version" content="Web_AM_2.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Alejandro Montoya, diseñador multimedial en Buenos Aires. Campañas digitales, landings, diseño editorial y redes sociales.">
+  <title>Alejandro Montoya</title>
+  <link rel="icon" type="image/avif" href="recursos-v02/marca/isologo.avif">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400&family=Manrope:wght@400;500;600;800&family=Playfair+Display:ital,wght@1,500;1,800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="recursos-v02/estilos.css">
+  <script src="recursos-v02/pagina.js" defer></script>
+</head>
+<body>
+  <header class="nav shell" id="inicio" tabindex="-1">
+    <a class="logo" href="#inicio" aria-label="Alejandro Montoya — Inicio">
+<img src="recursos-v02/marca/isologo.avif" alt="" aria-hidden="true" width="500" height="500"></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" hidden>
+      Menú <span class="menu-icon" aria-hidden="true"></span>
+    </button>
+    <nav id="menu-principal" aria-label="Navegación principal">
+<a href="#casos">Trabajos</a><a href="#trabajos">Servicios</a><a href="#perfil">Sobre mí</a><a class="nav-contact" href="#contacto">Hablemos <svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5 4h7v7"/></svg></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="am-cover am-personal" aria-labelledby="am-cover-title">
+ <div class="am-personal__inner shell">
+  <div class="am-cover__copy">
+   <p class="am-cover__tag"><span aria-hidden="true"></span> DISEÑADOR MULTIMEDIAL <b>/</b> BUENOS AIRES</p>
+   <h1 id="am-cover-title" aria-label="Alejandro Montoya"><span class="name-row">Alejandro</span> <span class="name-row">Montoya<span class="name-dot" aria-hidden="true"></span></span></h1>
+   <p class="am-personal__line">Una idea, muchos formatos.</p>
+   <p class="am-cover__intro">Diseño campañas, landings y catálogos para que tu marca se reconozca en cada pieza.</p>
+   <div class="am-cover__actions">
+    <a class="am-cover__behance" href="https://www.behance.net/gallery/248562867/Pf-2025" target="_blank" rel="noopener noreferrer"><span>Mi portfolio en Behance</span><svg width="14" height="14" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5 4h7v7"/></svg></a>
+   </div>
+  </div>
+  <figure class="am-personal__portrait">
+   <div class="am-personal__photo">
+    <img src="recursos-v02/perfil/alejandro.webp" width="503" height="356" alt="Retrato de Alejandro Montoya" fetchpriority="high">
+   </div>
+   <svg class="am-spark" aria-hidden="true" viewBox="0 0 64 64" fill="currentColor"><path d="M32 0Q34 30 64 32Q34 34 32 64Q30 34 0 32Q30 30 32 0Z"/></svg>
+   <figcaption class="am-personal__caption"><span class="am-caption__sr">Especialidades: campañas digitales, diseño web, diseño editorial y redes sociales.</span><span class="am-caption__slide" data-am-caption aria-hidden="true"><span>Campañas digitales</span></span></figcaption>
+  </figure>
+  <a class="am-explore" href="#casos">
+   <svg width="18" height="28" viewBox="0 0 18 28" fill="none" aria-hidden="true">
+    <rect x="1" y="1" width="16" height="26" rx="8" stroke="currentColor" stroke-width="1.5"/>
+    <path d="M9 6v4" stroke="var(--coral)" stroke-width="2.5" stroke-linecap="round"/>
+   </svg>
+   Explorar proyectos
+  </a>
+  <div class="am-cover__proof" role="group" aria-label="Experiencia destacada">
+   <div class="proof-set is-current">
+    <p><strong>5 países</strong><span>Campañas para Mercado Libre</span></p>
+    <p><strong>30+ piezas</strong><span>Por campaña Tier&nbsp;1</span></p>
+    <p><strong>5 marcas</strong><span>Diseño para redes sociales</span></p>
+   </div>
+   <div class="proof-set">
+    <p><strong>35% menos tiempo</strong><span>En la producción de entregas semanales</span></p>
+    <p><strong>Figma + Sheets</strong><span>Actualización de precios e imágenes en catálogos</span></p>
+    <p><strong>Trabajo en equipo</strong><span>Plantillas compartidas y formación de diseñadores</span></p>
+   </div>
+   <div class="proof-set">
+    <p><strong>Campañas web</strong><span>Del banner a la landing</span></p>
+    <p><strong>Diseño editorial</strong><span>Catálogos para varias marcas</span></p>
+    <p><strong>Figma</strong><span>Componentes para adaptar piezas en serie</span></p>
+   </div>
+  </div>
+ </div>
+</section>
+
+    <section class="am-projects" id="casos" aria-labelledby="am-projects-title">
+      <div class="am-projects__inner shell">
+        <header class="section-head am-projects__head">
+          <h2 id="am-projects-title">Trabajos</h2>
+        </header>
+        <div class="pf-filters" role="group" aria-label="Filtrar trabajos">
+          <button type="button" data-filter="todos" aria-pressed="true" aria-controls="work-list">Todos</button>
+          <button type="button" data-filter="editorial" aria-pressed="false" aria-controls="work-list">Editorial</button>
+          <button type="button" data-filter="campanas" aria-pressed="false" aria-controls="work-list">Campañas digitales</button>
+          <button type="button" data-filter="landings" aria-pressed="false" aria-controls="work-list">Landings</button>
+          <button type="button" data-filter="banners" aria-pressed="false" aria-controls="work-list">Banners</button>
+          <button type="button" data-filter="social" aria-pressed="false" aria-controls="work-list">Redes sociales</button>
+        </div>
+        <div class="pf-gallery" id="work-list">
+          <button type="button" class="pf-item" data-category="editorial" data-open-ital aria-haspopup="dialog">
+            <span class="pf-art"><img src="recursos-v02/previas/italcosmetica-01.avif" alt="" loading="lazy" decoding="async"><img src="recursos-v02/previas/italcosmetica-02.avif" alt="" loading="lazy" decoding="async"><span class="pf-more" aria-hidden="true">Ver más</span></span>
+            <span class="pf-caption"><strong>Italcosmetica</strong><span>Editorial</span></span>
+          </button>
+          <button type="button" class="pf-item" data-category="banners" data-main-slider aria-haspopup="dialog">
+            <span class="pf-art"><img src="recursos-v02/campanas/climatizacion-mobile.webp" alt="" loading="lazy" decoding="async"><span class="pf-more" aria-hidden="true">Ver más</span></span>
+            <span class="pf-caption"><strong>Main Sliders</strong><span>Mercado Libre · 9 campañas</span></span>
+          </button>
+          <button type="button" class="pf-item" data-category="social" data-v2-gallery="redes-01" aria-haspopup="dialog">
+            <span class="pf-art"><img src="recursos-v02/previas/desiderum-01.webp" alt="" loading="lazy" decoding="async"><img src="recursos-v02/previas/desiderum-02.webp" alt="" loading="lazy" decoding="async"><span class="pf-more" aria-hidden="true">Ver más</span></span>
+            <span class="pf-caption"><strong>Desiderum</strong><span>Redes sociales</span></span>
+          </button>
+          <button type="button" class="pf-item" data-category="landings" data-landing="landing-03" aria-haspopup="dialog">
+            <span class="pf-art">
+              <span class="pf-window" aria-hidden="true"><span class="pf-window-bar"><i></i><i></i><i></i></span>
+                <span class="pf-window-page"><img src="recursos-v02/landings/cyber-lunes-01.webp" width="1200" height="755" alt="" loading="lazy" decoding="async"><img src="recursos-v02/landings/cyber-lunes-02.webp" width="1200" height="735" alt="" loading="lazy" decoding="async"><img src="recursos-v02/landings/cyber-lunes-03.webp" width="1200" height="496" alt="" loading="lazy" decoding="async"></span>
+              </span>
+              <span class="pf-more" aria-hidden="true">Ver más</span>
+            </span>
+            <span class="pf-caption"><strong>Cyber Lunes</strong><span>Landing · Mercado Libre</span></span>
+          </button>
+          <button type="button" class="pf-item" data-category="editorial" data-v2-gallery="folletos" aria-haspopup="dialog">
+            <span class="pf-art"><img src="recursos-v02/previas/folleto-01.webp" alt="" loading="lazy" decoding="async"><img src="recursos-v02/previas/folleto-02.webp" alt="" loading="lazy" decoding="async"><span class="pf-more" aria-hidden="true">Ver más</span></span>
+            <span class="pf-caption"><strong>Folletos</strong><span>Editorial</span></span>
+          </button>
+          <button type="button" class="pf-item" data-category="banners" data-v2-gallery="display" aria-haspopup="dialog">
+            <span class="pf-art"><img src="recursos-v02/previas/display-01.webp" alt="" loading="lazy" decoding="async"><span class="pf-more" aria-hidden="true">Ver más</span></span>
+            <span class="pf-caption"><strong>Display</strong><span>Mercado Libre</span></span>
+          </button>
+          <button type="button" class="pf-item" data-category="social" data-v2-gallery="redes-02" aria-haspopup="dialog">
+            <span class="pf-art"><img src="recursos-v02/previas/herrajes-patricios-01.webp" alt="" loading="lazy" decoding="async"><img src="recursos-v02/previas/herrajes-patricios-02.webp" alt="" loading="lazy" decoding="async"><span class="pf-more" aria-hidden="true">Ver más</span></span>
+            <span class="pf-caption"><strong>Herrajes Patricios</strong><span>Redes sociales</span></span>
+          </button>
+          <button type="button" class="pf-item" data-category="campanas" data-landing="landing-01" aria-haspopup="dialog">
+            <span class="pf-art pf-dobles">
+              <span class="pf-dobles__screen">
+                <img src="recursos-v02/landings/fechas-dobles-01.webp" width="1200" height="629" alt="" loading="lazy">
+                <img src="recursos-v02/landings/fechas-dobles-02.webp" width="1200" height="345" alt="" loading="lazy">
+              </span>
+              <span class="pf-dobles__banner">
+                <img src="recursos-v02/campanas/fechas-dobles-mobile.webp" width="984" height="449" alt="" loading="lazy">
+              </span>
+              <span class="pf-more" aria-hidden="true">Ver más</span>
+            </span>
+            <span class="pf-caption"><strong>Fechas Dobles</strong><span>Main Sliders y landing · Mercado Libre</span></span>
+          </button>
+          <button type="button" class="pf-item" data-category="social" data-v2-gallery="redes-03" aria-haspopup="dialog">
+            <span class="pf-art"><img src="recursos-v02/previas/dulces-huellas-01.webp" alt="" loading="lazy" decoding="async"><img src="recursos-v02/previas/dulces-huellas-02.webp" alt="" loading="lazy" decoding="async"><span class="pf-more" aria-hidden="true">Ver más</span></span>
+            <span class="pf-caption"><strong>Dulces Huellas</strong><span>Redes sociales</span></span>
+          </button>
+          <button type="button" class="pf-item" data-category="landings" data-landing="landing-02" aria-haspopup="dialog">
+            <span class="pf-art">
+              <span class="pf-window" aria-hidden="true"><span class="pf-window-bar"><i></i><i></i><i></i></span>
+                <span class="pf-window-page"><img src="recursos-v02/landings/celulares-01.webp" width="1200" height="550" alt="" loading="lazy" decoding="async"><img src="recursos-v02/landings/celulares-02.webp" width="1200" height="732" alt="" loading="lazy" decoding="async"><img src="recursos-v02/landings/celulares-03.webp" width="1200" height="550" alt="" loading="lazy" decoding="async"></span>
+              </span>
+              <span class="pf-more" aria-hidden="true">Ver más</span>
+            </span>
+            <span class="pf-caption"><strong>Celulares</strong><span>Landing · Mercado Libre</span></span>
+          </button>
+          <button type="button" class="pf-item" data-category="landings" data-landing="landing-04" aria-haspopup="dialog">
+            <span class="pf-art">
+              <span class="pf-window" aria-hidden="true"><span class="pf-window-bar"><i></i><i></i><i></i></span>
+                <span class="pf-window-page"><img src="recursos-v02/landings/deporte-01.webp" width="1200" height="559" alt="" loading="lazy" decoding="async"><img src="recursos-v02/landings/deporte-02.webp" width="1200" height="531" alt="" loading="lazy" decoding="async"><img src="recursos-v02/landings/deporte-03.webp" width="1200" height="307" alt="" loading="lazy" decoding="async"></span>
+              </span>
+              <span class="pf-more" aria-hidden="true">Ver más</span>
+            </span>
+            <span class="pf-caption"><strong>Deporte</strong><span>Landing · Mercado Libre</span></span>
+          </button>
+          <button type="button" class="pf-item" data-category="social" data-v2-gallery="redes-04" aria-haspopup="dialog">
+            <span class="pf-art"><img src="recursos-v02/previas/aiyra-01.webp" alt="" loading="lazy" decoding="async"><img src="recursos-v02/previas/aiyra-02.webp" alt="" loading="lazy" decoding="async"><span class="pf-more" aria-hidden="true">Ver más</span></span>
+            <span class="pf-caption"><strong>Aiyra</strong><span>Redes sociales</span></span>
+          </button>
+          <button type="button" class="pf-item" data-category="landings" data-landing="landing-05" aria-haspopup="dialog">
+            <span class="pf-art">
+              <span class="pf-window" aria-hidden="true"><span class="pf-window-bar"><i></i><i></i><i></i></span>
+                <span class="pf-window-page"><img src="recursos-v02/landings/electrodomesticos-01.webp" width="1200" height="444" alt="" loading="lazy" decoding="async"><img src="recursos-v02/landings/electrodomesticos-02.webp" width="1200" height="326" alt="" loading="lazy" decoding="async"><img src="recursos-v02/landings/electrodomesticos-03.webp" width="1200" height="314" alt="" loading="lazy" decoding="async"></span>
+              </span>
+              <span class="pf-more" aria-hidden="true">Ver más</span>
+            </span>
+            <span class="pf-caption"><strong>Electrodomésticos</strong><span>Landing · Mercado Libre</span></span>
+          </button>
+          <button type="button" class="pf-item" data-category="social" data-v2-gallery="redes-05" aria-haspopup="dialog">
+            <span class="pf-art"><img src="recursos-v02/previas/pretty-nails-01.webp" alt="" loading="lazy" decoding="async"><img src="recursos-v02/previas/pretty-nails-02.webp" alt="" loading="lazy" decoding="async"><span class="pf-more" aria-hidden="true">Ver más</span></span>
+            <span class="pf-caption"><strong>Pretty Nails Claudina</strong><span>Redes sociales</span></span>
+          </button>
+          <button type="button" class="pf-item" data-category="landings" data-landing="landing-06" aria-haspopup="dialog">
+            <span class="pf-art">
+              <span class="pf-window" aria-hidden="true"><span class="pf-window-bar"><i></i><i></i><i></i></span>
+                <span class="pf-window-page"><img src="recursos-v02/landings/gaming-01.webp" width="1200" height="470" alt="" loading="lazy" decoding="async"><img src="recursos-v02/landings/gaming-02.webp" width="1200" height="414" alt="" loading="lazy" decoding="async"><img src="recursos-v02/landings/gaming-03.webp" width="1200" height="541" alt="" loading="lazy" decoding="async"></span>
+              </span>
+              <span class="pf-more" aria-hidden="true">Ver más</span>
+            </span>
+            <span class="pf-caption"><strong>Gaming</strong><span>Landing · Mercado Libre</span></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="work shell" aria-labelledby="services-title">
+      <div class="section-head am-service-head" id="trabajos"><h2 id="services-title">Servicios</h2></div>
+      <div class="project-grid">
+        <button class="project work-card reveal" type="button" data-service="catalogos" aria-label="Ver Catálogos interactivos" aria-haspopup="dialog">
+          <span class="project-art project-thumb"><img src="recursos-v02/servicios/catalogos.avif" alt="" width="470" height="470" loading="lazy" decoding="async"><span class="project-cta" aria-hidden="true">Ver más</span></span>
+          <span class="project-info"><strong>Catálogos interactivos</strong><span>Automatización editorial</span></span>
+        </button>
+        <button class="project work-card reveal" type="button" data-service="logos" aria-label="Ver Logos" aria-haspopup="dialog">
+          <span class="project-art project-thumb"><img src="recursos-v02/servicios/logos.avif" alt="" width="470" height="470" loading="lazy" decoding="async"><span class="project-cta" aria-hidden="true">Ver más</span></span>
+          <span class="project-info"><strong>Logos</strong><span>Identidad visual</span></span>
+        </button>
+        <button class="project work-card reveal" type="button" data-service="redes" aria-label="Ver Redes Sociales" aria-haspopup="dialog">
+          <span class="project-art project-thumb"><img src="recursos-v02/servicios/redes.avif" alt="" width="470" height="470" loading="lazy" decoding="async"><span class="project-cta" aria-hidden="true">Ver más</span></span>
+          <span class="project-info"><strong>Redes Sociales</strong><span>Contenido digital</span></span>
+        </button>
+        <button class="project work-card reveal" type="button" data-service="pack" aria-label="Ver Pack" aria-haspopup="dialog">
+          <span class="project-art project-thumb"><img src="recursos-v02/servicios/pack.avif" alt="" width="470" height="470" loading="lazy" decoding="async"><span class="project-cta" aria-hidden="true">Ver más</span></span>
+          <span class="project-info"><strong>Pack</strong><span>Servicios a medida</span></span>
+        </button>
+      </div>
+    </section>
+
+    <div class="am-section-rule">
+<section class="about shell reveal" id="perfil">
+      <div class="about-kicker">Sobre mí</div>
+      <div class="about-copy">
+        <h2 class="about-title">Diseño las piezas <em>y el sistema</em> que las conecta.</h2>
+        <p class="about-intro">En Meet Super trabajé en campañas de Mercado Libre para Colombia, Chile, Perú, Ecuador y Uruguay. En fechas como Hot Sale llegué a gestionar más de 30 piezas por campaña.</p>
+        <p class="about-personal">Si cambia una oferta a último momento, ¿cómo la actualizamos en todos los formatos? En Figma preparo componentes que el equipo puede reutilizar. Para los catálogos, conecto la plantilla con una hoja de cálculo y sincronizo los cambios de una sola vez.</p>
+        <p class="about-guide">Conocé mi recorrido y mi forma de trabajar. Desplegá cada categoría.</p>
+        <div class="about-accordion">
+          <details><summary><span><small>Trayectoria</small>Experiencia profesional</span></summary><div class="about-detail">
+<article><h3>Meet Super <span>2022 — 2026</span></h3><p>Diseñador gráfico para campañas regionales de Mercado Libre en Colombia, Chile, Perú, Ecuador y Uruguay.</p><ul><li>Main sliders, anuncios y landings para Hot Sale, Cyber Monday, Black Friday y otras campañas comerciales.</li><li>Componentes y variantes reutilizables para resolver cambios masivos sin perder consistencia visual.</li><li>Colaboración con líderes y diseñadores, estandarización de procesos y acompañamiento al nuevo personal.</li></ul>
+</article>
+<article><h3>Cromántica <span>2024 — actualidad</span></h3><p>Diseño de piezas para redes sociales y organización visual del contenido, respetando la identidad de cada marca.</p><p>Optimización de la producción del equipo, con una reducción del 35% en los tiempos de entregables semanales.</p>
+</article></div>
+</details>
+          <details><summary><span><small>Enfoque</small>Cómo trabajo y qué puedo aportar</span></summary><div class="about-detail"><ul><li><strong>Diseño para campañas:</strong> adapto una idea a distintos formatos web y redes, manteniendo una identidad coherente.</li><li><strong>Sistemas escalables:</strong> preparo componentes y plantillas reutilizables para agilizar la producción.</li><li><strong>Catálogos conectados:</strong> vinculo plantillas de Figma con Google Sheets para sincronizar cambios de datos en conjunto y exportar las piezas.</li><li><strong>Trabajo en equipo:</strong> comparto criterios y ordeno procesos para facilitar las entregas.</li><li><strong>Campañas Tier 1:</strong> Trabajo en campañas de alto volumen como Hot Sale, Cyber Week, Cyber Monday, Black Friday, Aniversario Mercado Libre y Navidad. Organizo la producción con componentes y variantes reutilizables para adaptar numerosas piezas y resolver cambios a escala, manteniendo la consistencia visual y agilizando las entregas.</li></ul><a class="about-link" href="#trabajos">Explorar mis servicios ↗</a></div>
+</details>
+          <details><summary><span><small>Formación</small>Diseño multimedia, motion y UX/UI</span></summary><div class="about-detail"><ul class="about-education"><li><strong>Tecnicatura Superior en Diseño Multimedial</strong><span>Escuela Da Vinci · 2015 — 2022</span></li><li><strong>Curso de Motion Graphics Publicitario</strong><span>Escuela Da Vinci · 2021 — 2022</span></li><li><strong>Curso de Diseño UX/UI</strong><span>Coderhouse · 2022 — 2023</span></li></ul></div>
+</details>
+          <details><summary><span><small>Conocimientos</small>Herramientas e idiomas</span></summary><div class="about-detail"><h3>Diseño y producción</h3><p>Figma, Illustrator, Photoshop, After Effects y Premiere Pro.</p><h3>Inteligencia Artificial</h3><p>ChatGPT Work, Gemini y Adobe Firefly como apoyo al proceso creativo.</p><h3>Gestión de trabajo</h3><p>Slack, Wrike y COR para la comunicación, organización y seguimiento del trabajo.</p><h3>Idiomas</h3><p>Español nativo · Inglés básico.</p></div>
+</details>
+        </div>
+        <a class="about-link about-portfolio-link" href="https://www.behance.net/alejandro_montoya" target="_blank" rel="noopener noreferrer">Conocé mi trabajo en Behance ↗</a>
+      </div>
+    </section>
+</div>
+  </main>
+
+<dialog class="am-reader am-case-dialog am-ital-pair" id="caso-italcosmetica" aria-labelledby="reader-title">
+ <button type="button" class="am-reader__close am-ital-global-close" aria-label="Cerrar proyecto" autofocus><span aria-hidden="true">×</span></button>
+ <div class="am-ital-viewport"><div class="am-ital-layout">
+  <section class="am-ital-panel am-ital-info" aria-label="Información del proyecto">
+   <header class="am-ital-panel-bar">DISEÑO EDITORIAL <b>/</b> ITALCOSMETICA</header>
+   <div class="am-reader__story">
+   <span class="am-reader__kicker">FIGMA + GOOGLE SHEETS</span>
+   <h2 id="reader-title">Italcosmetica</h2>
+   <p class="am-reader__lead">Un catálogo de cosmética que se actualiza sin rehacer el diseño.</p>
+   <details class="am-reader__details" open><summary>Leer cómo se resolvió</summary><dl>
+    <dt>Problemática</dt><dd>Reunir productos y promociones de distintas marcas sin que cada actualización implique rehacer el catálogo.</dd>
+    <dt>Solución</dt><dd>Diseñé una plantilla en Figma conectada a Google Sheets para actualizar productos, promociones e imágenes sin rehacer la diagramación. Las dos ediciones muestran cómo cambia el contenido sin rediseñar la estructura.</dd>
+   </dl>
+</details>
+  </div>
+  <footer class="am-ital-side-footer"><div class="am-ital-side-controls"><label class="am-edition-select">Edición <select data-ital-edition><option value="junio">Junio 2026</option><option value="diciembre">Diciembre 2026</option></select></label></div><p class="am-case-caption"><span class="am-case-sr" data-page-caption>Acciones comerciales generales</span><span data-page-number aria-live="polite">Página 1 de 5</span></p><small class="am-reader__note">Las promociones se muestran como parte del caso de diseño.</small></footer>
+  </section>
+  <section class="am-ital-panel am-ital-book" aria-label="Revista interactiva de Italcosmetica">
+   <div class="am-ital-sheet">
+    <button type="button" class="am-ital-image-trigger" aria-haspopup="dialog" aria-label="Ver página en pantalla completa" title="Ver en pantalla completa">
+<img width="1414" height="2000" alt="" draggable="false"></button>
+   </div>
+   <nav class="am-ital-float-arrows" aria-label="Cambiar de página"><div class="am-case-paging">
+<button type="button" class="am-case-arrow" data-step="-1" aria-label="Página anterior"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m6-6-6 6 6 6"/></svg></button>
+<button type="button" class="am-case-arrow" data-step="1" aria-label="Página siguiente"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button></div></nav>
+  </section>
+ </div></div>
+</dialog>
+<dialog class="am-ital-full" id="ital-pantalla-completa" aria-label="Página de Italcosmetica en pantalla completa">
+ <header class="am-ital-full-bar">
+  <span class="am-ital-full-caption" data-full-caption aria-live="polite"></span>
+  <button type="button" class="am-ital-full-close" aria-label="Salir de pantalla completa" autofocus>×</button>
+ </header>
+ <div class="am-ital-full-sheet">
+<img width="1414" height="2000" alt="" draggable="false"></div>
+ <nav class="am-ital-full-nav" aria-label="Páginas en pantalla completa">
+  <button type="button" data-full-prev aria-label="Página anterior"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m6-6-6 6 6 6"/></svg></button>
+  <span data-full-count></span>
+  <button type="button" data-full-next aria-label="Página siguiente"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+ </nav>
+</dialog>
+
+  <dialog class="service-guide" aria-labelledby="service-title">
+    <header class="guide-bar">
+      <span>Servicios <b>/</b> <span data-guide-name></span></span>
+      <button type="button" aria-label="Cerrar servicio" autofocus>×</button>
+    </header>
+    <div class="guide-body" tabindex="0">
+      <h2 id="service-title"></h2>
+      <p class="guide-lead"></p>
+      <ol class="guide-steps" aria-label="Cómo trabajamos"></ol>
+      <div class="guide-scope"></div>
+      <footer class="guide-actions">
+        <a class="pf-email">Pedir presupuesto por email ↗</a>
+      </footer>
+    </div>
+  </dialog>
+
+  <footer class="am-contact" id="contacto" aria-labelledby="contact-title">
+    <div class="am-contact__inner">
+      <div class="am-contact__main">
+        <div class="am-contact__copy">
+          <p class="am-eyebrow">¿Tenés un proyecto en mente?</p>
+          <h2 id="contact-title"><a href="mailto:Alejandromontoya134@gmail.com?subject=Consulta%20por%20un%20proyecto">Hagamos algo<br><em>increíble.</em></a></h2>
+          <a class="am-contact__mail" href="mailto:Alejandromontoya134@gmail.com?subject=Consulta%20por%20un%20proyecto">Alejandromontoya134@gmail.com</a>
+        </div>
+        <div class="am-contact__art" aria-hidden="true">
+          <img src="recursos-v02/marca/isologo.avif" width="500" height="500" loading="lazy" alt="">
+          <svg viewBox="0 0 64 64" fill="currentColor"><path d="M32 0Q34 30 64 32Q34 34 32 64Q30 34 0 32Q30 30 32 0Z"/></svg>
+        </div>
+      </div>
+      <div class="am-contact__bottom"><span>© 2026 Alejandro Montoya</span><div><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=Alejandromontoya134%40gmail.com" target="_blank" rel="noopener noreferrer">Email</a><a href="https://www.behance.net/alejandro_montoya" target="_blank" rel="noopener noreferrer">Behance</a><a href="https://www.linkedin.com/in/ale-montoya/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div></div>
+    </div>
+  </footer>
+  <a class="back-to-top" href="#inicio" aria-label="Volver al inicio" aria-hidden="true" inert>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20V4m-7 7 7-7 7 7"/></svg>
+  </a>
+
+<dialog class="am-reader am-case-dialog am-ital-pair pf-reader" id="pf-reader" aria-labelledby="pf-title">
+  <button class="am-reader__close am-ital-global-close" type="button" aria-label="Cerrar detalle" autofocus>×</button>
+  <div class="am-ital-viewport">
+    <div class="am-ital-layout">
+      <section class="am-ital-panel am-ital-info">
+        <header class="am-ital-panel-bar" data-category-label></header>
+        <div class="am-reader__story">
+          <h2 id="pf-title"></h2>
+          <p class="am-reader__lead"></p>
+          <div data-story></div>
+        </div>
+      </section>
+      <section class="pf-visual" aria-label="Vista de las piezas">
+        <div class="pf-stage"></div>
+        <nav class="am-ital-float-arrows" aria-label="Recorrer piezas">
+          <button type="button" class="am-case-arrow" data-prev aria-label="Anterior">←</button>
+          <span class="pf-page" aria-live="polite"></span>
+          <button type="button" class="am-case-arrow" data-next aria-label="Siguiente">→</button>
+        </nav>
+      </section>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="am-ital-full" id="pf-full" aria-label="Pieza en pantalla completa">
+  <header class="am-ital-full-bar">
+    <span class="am-ital-full-caption" aria-live="polite"></span>
+    <button type="button" class="flow-zoom" aria-pressed="false" aria-label="Zoom de la pieza">2×</button>
+    <button type="button" class="am-ital-full-close" aria-label="Salir de pantalla completa" autofocus>×</button>
+  </header>
+  <div class="am-ital-full-sheet"><img alt="" draggable="false"></div>
+  <nav class="am-ital-full-nav" aria-label="Navegar en pantalla completa">
+    <button type="button" data-prev aria-label="Anterior">←</button>
+    <span class="pf-page"></span>
+    <button type="button" data-next aria-label="Siguiente">→</button>
+  </nav>
+</dialog>
+
+</body>
+</html>
